@@ -46,7 +46,7 @@ resource "aws_instance" "backend" {
 
 
 
-  depends_on = [ aws_db_instance.rds ]
+  
 }
 
 
